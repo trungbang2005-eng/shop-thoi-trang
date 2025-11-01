@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop Thời Trang - Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="logo">Shop Thời Trang</h1>
+      <nav class="main-nav">
+        <a href="#products">Sản Phẩm</a>
+        <a href="#cart">Giỏ Hàng</a>
+        <a href="#contact">Liên Hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="hero" class="hero">
+      <h2>Thời trang chất — Giá cả hợp lý</h2>
+      <p>BBR · Gucci · Dior · Louis Vuitton · Ralph Lauren · Quần Short</p>
+    </section>
+
+    <section id="products">
+      <h2>Sản Phẩm</h2>
+
+      <div class="category">
+        <h3>BBR</h3>
+        <div class="product-list">
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=BBR+1" alt="Áo BBR 1">
+            <h4>Áo BBR 1</h4>
+            <p class="price">250.000₫</p>
+            <button onclick="addToCart('Áo BBR 1', 250000)">Thêm vào giỏ</button>
+          </div>
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=BBR+2" alt="Áo BBR 2">
+            <h4>Áo BBR 2</h4>
+            <p class="price">270.000₫</p>
+            <button onclick="addToCart('Áo BBR 2', 270000)">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3>Gucci</h3>
+        <div class="product-list">
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=Gucci+1" alt="Áo Gucci 1">
+            <h4>Áo Gucci 1</h4>
+            <p class="price">300.000₫</p>
+            <button onclick="addToCart('Áo Gucci 1', 300000)">Thêm vào giỏ</button>
+          </div>
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=Gucci+2" alt="Áo Gucci 2">
+            <h4>Áo Gucci 2</h4>
+            <p class="price">320.000₫</p>
+            <button onclick="addToCart('Áo Gucci 2', 320000)">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3>Dior</h3>
+        <div class="product-list">
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=Dior+1" alt="Áo Dior 1">
+            <h4>Áo Dior 1</h4>
+            <p class="price">280.000₫</p>
+            <button onclick="addToCart('Áo Dior 1', 280000)">Thêm vào giỏ</button>
+          </div>
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=Dior+2" alt="Áo Dior 2">
+            <h4>Áo Dior 2</h4>
+            <p class="price">300.000₫</p>
+            <button onclick="addToCart('Áo Dior 2', 300000)">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3>Louis Vuitton</h3>
+        <div class="product-list">
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=LV+1" alt="Áo LV 1">
+            <h4>Áo LV 1</h4>
+            <p class="price">350.000₫</p>
+            <button onclick="addToCart('Áo LV 1', 350000)">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3>Ralph Lauren</h3>
+        <div class="product-list">
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=Ralph+1" alt="Áo Ralph 1">
+            <h4>Áo Ralph 1</h4>
+            <p class="price">280.000₫</p>
+            <button onclick="addToCart('Áo Ralph 1', 280000)">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3>Quần Short</h3>
+        <div class="product-list">
+          <div class="product">
+            <img src="https://via.placeholder.com/240x160?text=Short+1" alt="Quần Short 1">
+            <h4>Quần Short 1</h4>
+            <p class="price">220.000₫</p>
+            <button onclick="addToCart('Quần Short 1', 220000)">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <aside id="cart" class="cart">
+      <h2>Giỏ Hàng</h2>
+      <ul id="cart-items"></ul>
+      <p id="total">Tổng: 0₫</p>
+      <button id="clear-cart" onclick="clearCart()">Xóa giỏ hàng</button>
+    </aside>
+
+    <section id="contact" class="contact">
+      <h2>Liên Hệ</h2>
+      <p>Email: shopthoitrang@example.com</p>
+      <p>SĐT: 0123 456 789</p>
+      <p>Địa chỉ: TP. Hồ Chí Minh (ví dụ)</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2025 Shop Thời Trang - Demo</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
